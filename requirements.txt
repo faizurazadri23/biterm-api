@@ -1,0 +1,7 @@
+Flask
+gensim
+nltk
+PyMuPDF
+bitermplus
+numpy
+scikit-learn
